@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sum of Arguments Project</title>
+</head>
+<body>
+
+<script>
+function sum() {
+    var total = 0;
+    for (var i = 0; i < arguments.length; i++) {
+        total += arguments[i];
+    }
+    return total;
+}
+
+let result = sum(5, 10, 15, 20); 
+document.write("<h3>Sum of Arguments:</h3>");
+document.write("Sum = " + result + "<br><br>");
+
+document.write("<h3>Trigonometric Values (in Degrees):</h3>");
+
+function toRadians(degree) {
+    return degree * (Math.PI / 180);
+}
+
+var degrees = [30, 45, 60];
+for (let i = 0; i < degrees.length; i++) {
+    let d = degrees[i];
+    document.write("<b>Degree: " + d + "°</b><br>");
+    document.write("sin(" + d + ") = " + Math.sin(toRadians(d)) + "<br>");
+    document.write("cos(" + d + ") = " + Math.cos(toRadians(d)) + "<br>");
+    document.write("tan(" + d + ") = " + Math.tan(toRadians(d)) + "<br><br>");
+}
+
+let trigValues = {
+    sin30: Math.sin(toRadians(30)),
+    cos60: Math.cos(toRadians(60)),
+    tan45: Math.tan(toRadians(45))
+};
+
+document.write("<h3>Trigonometric Values (Using Object):</h3>");
+document.write("sin(30°) = " + trigValues.sin30 + "<br>");
+document.write("cos(60°) = " + trigValues.cos60 + "<br>");
+document.write("tan(45°) = " + trigValues.tan45 + "<br>");
+
+</script>
+
+</body>
+</html>
